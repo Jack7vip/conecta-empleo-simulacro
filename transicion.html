@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cambio de sector | Conecta Empleo</title>
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><div><strong>Conecta Empleo</strong><nav aria-label="Segmentos"><a href="index.html">Primer empleo</a><a href="experiencia.html">Profesionales</a><a href="transicion.html" aria-current="page">Cambio de sector</a></nav></div></header>
+<main>
+<h1>Explora tu siguiente sector</h1><p>Reconoce tus habilidades transferibles y elige qué aprender para postular a un nuevo rol.</p>
+<div class="layout"><div>
+<section><h2>Mapa de habilidades</h2><form data-response="Mapa de muestra para {datos}: Excel y reportes son transferibles. Practica SQL para consultar datos.">
+<label for="sector">Sector objetivo</label><select id="sector" name="sector"><option>Analítica de datos</option></select>
+<label for="habilidad">Habilidad actual</label><select id="habilidad" name="habilidad"><option>Excel y reportes</option></select>
+<button>Ver mapa</button><button type="reset">Restablecer</button><p role="status"></p></form></section>
+<section><h2>Ruta de capacitación</h2><details><summary>SQL básico · 4 semanas</summary><p>Practica consultas para extraer información de una base de datos.</p></details>
+<button aria-pressed="false" data-status="ruta" data-action="Curso guardado en tu ruta de muestra." data-undo="Curso retirado de tu ruta.">Guardar curso</button><p id="ruta" role="status"></p></section>
+<section><h2>Mentorías del sector</h2><details><summary>Conversación con una analista de datos</summary><p>Sesión introductoria de 30 minutos · Modalidad virtual.</p></details>
+<button aria-pressed="false" data-status="mentoria" data-action="Mentoría marcada como favorita." data-undo="Mentoría retirada de favoritos.">Guardar mentoría</button><p id="mentoria" role="status"></p></section>
+</div>
+<aside aria-labelledby="asistente"><h2 id="asistente">Explorador de roles afines</h2><p>Simulación interactiva de IA</p>
+<form data-response="Simulación: para «{datos}», explora Analista de datos júnior. Contrasta sus requisitos con el mapa y revisa la vacante original.">
+<label for="criterio">Habilidades que deseas reutilizar</label><input id="criterio" name="criterio" value="Excel y reportes" required>
+<div><button>Ver sugerencia</button><button type="button" data-dismiss>Descartar</button></div>
+<p role="status"></p>
+</form></aside></div>
+</main>
+</body>
+</html>

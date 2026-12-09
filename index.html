@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Primer empleo | Conecta Empleo</title>
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><div><strong>Conecta Empleo</strong><nav aria-label="Segmentos"><a href="index.html" aria-current="page">Primer empleo</a><a href="experiencia.html">Profesionales</a><a href="transicion.html">Cambio de sector</a></nav></div></header>
+<main>
+<h1>Encuentra tu primera oportunidad</h1><p>Filtra convocatorias, revisa los requisitos y organiza tus fechas límite.</p>
+<div class="layout"><div>
+<section><h2>Buscar oportunidades</h2>
+<form data-response="Filtro aplicado ({datos}). Resultado de muestra: Prácticas de análisis de datos.">
+<label for="modalidad">Modalidad</label><select id="modalidad" name="modalidad"><option>Todas</option><option>Híbrida</option></select>
+<label for="nivel">Nivel</label><select id="nivel" name="nivel"><option>Prácticas</option><option>Júnior</option></select>
+<div><button>Aplicar filtros</button><button type="reset">Limpiar filtros</button></div><p role="status"></p></form></section>
+<section><h2>Prácticas de análisis de datos</h2><p>Híbrida · Cierra el 18 de diciembre</p>
+<details><summary>Revisar requisitos obligatorios</summary><p>Estar cursando una carrera afín y manejar hojas de cálculo. Modalidad híbrida significa combinar trabajo remoto y presencial.</p></details>
+<button aria-pressed="false" data-status="guardado" data-action="Guardada. Recordatorio de muestra: 17 de diciembre." data-undo="Oportunidad retirada de guardados.">Guardar oportunidad</button>
+<p id="guardado" role="status"></p></section>
+</div>
+<aside aria-labelledby="asistente"><h2 id="asistente">Sugerencias para tu perfil</h2><p>Simulación interactiva de IA</p>
+<form data-response="Simulación: con «{datos}» como criterio, revisa las prácticas de análisis de datos. La convocatoria indica carrera afín y hojas de cálculo.">
+<label for="criterio">Área de interés</label><input id="criterio" name="criterio" value="Datos" required>
+<div><button>Ver sugerencia</button><button type="button" data-dismiss>Descartar</button></div>
+<p role="status"></p>
+</form></aside></div>
+</main>
+</body>
+</html>

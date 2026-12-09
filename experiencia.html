@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profesionales | Conecta Empleo</title>
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><div><strong>Conecta Empleo</strong><nav aria-label="Segmentos"><a href="index.html">Primer empleo</a><a href="experiencia.html" aria-current="page">Profesionales</a><a href="transicion.html">Cambio de sector</a></nav></div></header>
+<main>
+<h1>Compara ofertas y sigue tus postulaciones</h1><p>Revisa las condiciones de cada oferta y consulta la última actualización de tus procesos.</p>
+<div class="layout"><div>
+<section><h2>Comparar ofertas</h2><div class="scroll" tabindex="0" role="region" aria-label="Comparación de ofertas"><table>
+<caption>Dos ofertas de ejemplo</caption><tr><th scope="col">Criterio</th><th scope="col">Analista sénior</th><th scope="col">Líder de proyectos</th></tr>
+<tr><th scope="row">Remuneración</th><td>S/ 5 000</td><td>S/ 6 000</td></tr><tr><th scope="row">Modalidad</th><td>Remota</td><td>Híbrida</td></tr>
+<tr><th scope="row">Ubicación</th><td>Lima</td><td>Lima</td></tr><tr><th scope="row">Beneficios</th><td>Seguro privado</td><td>Horario flexible</td></tr>
+<tr><th scope="row">Crecimiento</th><td>Formación interna</td><td>Mentoría de liderazgo</td></tr></table></div></section>
+<section><h2>Postulación a Analista sénior</h2><p><strong>CV recibido</strong> · Última actualización: 9 de diciembre</p>
+<details><summary>Ver historial</summary><ol><li>8 de diciembre: borrador creado.</li><li>9 de diciembre: CV recibido.</li></ol></details></section>
+<section><h2>Perfil reutilizable</h2><button data-toggle aria-controls="perfil" aria-expanded="false">Revisar datos y destinatario</button>
+<div id="perfil" hidden><details><summary>Datos que compartirías</summary><p>Nombre, experiencia y CV. Destinatario: equipo de selección de la oferta.</p></details>
+<button aria-pressed="false" data-status="permiso" data-action="Permiso registrado para este borrador de muestra." data-undo="Permiso retirado del borrador.">Autorizar en el borrador</button><p id="permiso" role="status"></p></div></section>
+</div>
+<aside aria-labelledby="asistente"><h2 id="asistente">Asistente de comparación</h2><p>Simulación interactiva de IA</p>
+<form data-response="Simulación: tu prioridad es «{datos}». Revisa en la tabla qué ofrece cada puesto y confirma las condiciones antes de decidir.">
+<label for="criterio">Tu prioridad</label><input id="criterio" name="criterio" value="Trabajo remoto" required>
+<div><button>Ver sugerencia</button><button type="button" data-dismiss>Descartar</button></div>
+<p role="status"></p>
+</form></aside></div>
+</main>
+</body>
+</html>
